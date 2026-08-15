@@ -17,6 +17,6 @@ public class AnalyzeCompanyRiskCase {
            mas como irei apenas replicar o código para fins de estudos e revisão, não me importarei
            com testes (até porque ele testa nas aulas).
          */
-        sanctionClient.getCompanyRisk(domain.getRegistrationNumber());
+        var sanctions = sanctionClient.getCompanyRisk(domain.getRegistrationNumber());
     }
 }
