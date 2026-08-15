@@ -14,4 +14,8 @@ public class Company {
     private String name;
     private String registrationNumber;
     private Optional<RiskAssesment> riskAssesment;
+
+    public void applyRiskAssesment(RiskAssesment riskAssesment) {
+        this.riskAssesment = Optional.of(riskAssesment);
+    }
 }
